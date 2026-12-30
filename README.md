@@ -1,1 +1,0 @@
-LINK FOR TUTORIAL SOURCE: https://api.arcade.academy/en/latest/tutorials/card_game/index.html
